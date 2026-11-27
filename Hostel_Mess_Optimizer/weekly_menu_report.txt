@@ -1,0 +1,143 @@
+HOSTEL MESS WEEKLY MENU REPORT
+Generated on: 2026-11-24
+Students: 200   Diet: any   Daily budget per student: Rs. 110.00
+
+Monday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Bread Butter Toast              10    260        6      11
+          Peanut Butter Slice              9    190        7      16
+          Tea                              5     70        2       2
+Lunch     Steamed Rice (2 cups)           10    400        8       1
+          Sambar                          10    130        6       3
+          Cabbage Sabzi                   10    110        3       5
+Snack     Bread Pakora                     9    280        6      15
+Dinner    Khichdi                         10    420       13       8
+          Masoor Dal                      11    190       13       2
+          Matar Aloo                      12    190        7       6
+          Pickle and Papad                 4     70        3       3
+------------------------------------------------------------------------------
+TOTAL                                    100   2310       74      72
+TARGET                                   110   2300       70
+
+Tuesday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Semiya Upma                     10    240        6       7
+          Boiled Chana                     8    160        9       2
+          Coffee                           6     80        3       3
+Lunch     Khichdi                         10    420       13       8
+          Masoor Dal                      11    190       13       2
+          Matar Aloo                      12    190        7       6
+Snack     Samosa                          10    260        5      14
+Dinner    Lemon Rice                      10    420        8       7
+          Dal Fry                         12    200       11       6
+          Cabbage Sabzi                   10    110        3       5
+          Onion Salad                      4     35        1       0
+------------------------------------------------------------------------------
+TOTAL                                    103   2305       79      60
+TARGET                                   110   2300       70
+
+Wednesday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Besan Chilla (2 pcs)            14    300       14      11
+          Sprouts Salad                   10    140       10       1
+          Buttermilk                       5     60        3       3
+Lunch     Lemon Rice                      10    420        8       7
+          Dal Fry                         12    200       11       6
+          Baingan Bharta                  12    140        3       8
+Snack     Peanut Chikki                    8    200        6      10
+Dinner    Steamed Rice (2 cups)           10    400        8       1
+          Sambar                          10    130        6       3
+          Aloo Gobhi                      13    170        4       7
+          Salad Plate                      6     40        2       0
+------------------------------------------------------------------------------
+TOTAL                                    110   2200       75      57
+TARGET                                   110   2300       70
+
+Thursday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Bread Butter Toast              10    260        6      11
+          Peanut Butter Slice              9    190        7      16
+          Tea                              5     70        2       2
+Lunch     Steamed Rice (2 cups)           10    400        8       1
+          Sambar                          10    130        6       3
+          Cabbage Sabzi                   10    110        3       5
+Snack     Bread Pakora                     9    280        6      15
+Dinner    Khichdi                         10    420       13       8
+          Masoor Dal                      11    190       13       2
+          Matar Aloo                      12    190        7       6
+          Pickle and Papad                 4     70        3       3
+------------------------------------------------------------------------------
+TOTAL                                    100   2310       74      72
+TARGET                                   110   2300       70
+
+Friday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Semiya Upma                     10    240        6       7
+          Boiled Chana                     8    160        9       2
+          Coffee                           6     80        3       3
+Lunch     Khichdi                         10    420       13       8
+          Masoor Dal                      11    190       13       2
+          Matar Aloo                      12    190        7       6
+Snack     Samosa                          10    260        5      14
+Dinner    Lemon Rice                      10    420        8       7
+          Dal Fry                         12    200       11       6
+          Cabbage Sabzi                   10    110        3       5
+          Onion Salad                      4     35        1       0
+------------------------------------------------------------------------------
+TOTAL                                    103   2305       79      60
+TARGET                                   110   2300       70
+
+Saturday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Besan Chilla (2 pcs)            14    300       14      11
+          Sprouts Salad                   10    140       10       1
+          Buttermilk                       5     60        3       3
+Lunch     Lemon Rice                      10    420        8       7
+          Dal Fry                         12    200       11       6
+          Baingan Bharta                  12    140        3       8
+Snack     Peanut Chikki                    8    200        6      10
+Dinner    Steamed Rice (2 cups)           10    400        8       1
+          Sambar                          10    130        6       3
+          Aloo Gobhi                      13    170        4       7
+          Salad Plate                      6     40        2       0
+------------------------------------------------------------------------------
+TOTAL                                    110   2200       75      57
+TARGET                                   110   2300       70
+
+Sunday
+------------------------------------------------------------------------------
+Meal      Item                           Rs.   kcal  Prot(g)  Fat(g)
+------------------------------------------------------------------------------
+Breakfast Bread Butter Toast              10    260        6      11
+          Peanut Butter Slice              9    190        7      16
+          Tea                              5     70        2       2
+Lunch     Steamed Rice (2 cups)           10    400        8       1
+          Sambar                          10    130        6       3
+          Cabbage Sabzi                   10    110        3       5
+Snack     Bread Pakora                     9    280        6      15
+Dinner    Khichdi                         10    420       13       8
+          Masoor Dal                      11    190       13       2
+          Matar Aloo                      12    190        7       6
+          Pickle and Papad                 4     70        3       3
+------------------------------------------------------------------------------
+TOTAL                                    100   2310       74      72
+TARGET                                   110   2300       70
+
+WEEK SUMMARY
+------------------------------------------------------------------------------
+Cost per student for the week : Rs. 726.00
+Cost for all 200 students   : Rs. 145,200.00
+Average calories per day      : 2277 kcal
+Average protein per day       : 76 g
